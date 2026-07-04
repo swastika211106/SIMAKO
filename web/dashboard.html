@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SIMAKO</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icon Font (BoxIcons for modern look) -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">S</div>
+            <h2>SIMAKO</h2>
+        </div>
+        
+        <nav class="sidebar-menu">
+            <a href="#" class="menu-item active">
+                <i class='bx bx-grid-alt'></i>
+                <span>Dashboard</span>
+            </a>
+            
+            <div style="margin: 15px 0 5px 15px; font-size: 11px; font-weight: bold; color: #9CA3AF; text-transform: uppercase;">Master Data</div>
+            
+            <a href="#" class="menu-item">
+                <i class='bx bx-group'></i>
+                <span>Data Anggota</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class='bx bx-git-branch'></i>
+                <span>Data Divisi</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class='bx bx-briefcase'></i>
+                <span>Data Jabatan</span>
+            </a>
+            
+            <div style="margin: 15px 0 5px 15px; font-size: 11px; font-weight: bold; color: #9CA3AF; text-transform: uppercase;">Manajemen Kegiatan</div>
+            
+            <a href="#" class="menu-item">
+                <i class='bx bx-calendar-event'></i>
+                <span>Jadwal Kegiatan</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class='bx bx-task'></i>
+                <span>Kepanitiaan</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class='bx bx-check-square'></i>
+                <span>Absensi & Evaluasi</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <div class="user-profile">
+                <div class="avatar">A</div>
+                <div class="user-info">
+                    <h4>Admin Utama</h4>
+                    <p>Super Admin</p>
+                </div>
+            </div>
+            <a href="index.html" style="display: block; text-align: center; margin-top: 15px; color: var(--danger); text-decoration: none; font-size: 14px; font-weight: 500;">
+                <i class='bx bx-log-out'></i> Keluar
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="page-title">Overview Dashboard</div>
+            <div class="topbar-actions">
+                <button class="btn-icon"><i class='bx bx-search'></i></button>
+                <button class="btn-icon"><i class='bx bx-bell'></i></button>
+            </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            
+            <!-- Statistics -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class='bx bx-group'></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Total Anggota</h3>
+                        <p>124</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class='bx bx-git-branch'></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Divisi Aktif</h3>
+                        <p>8</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class='bx bx-calendar'></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Kegiatan Berjalan</h3>
+                        <p>3</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class='bx bx-check-circle'></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Kegiatan Selesai</h3>
+                        <p>42</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activities -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>Jadwal Kegiatan Terdekat</h3>
+                    <button class="btn-primary btn-sm">+ Tambah Kegiatan</button>
+                </div>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama Kegiatan</th>
+                            <th>Tanggal</th>
+                            <th>Lokasi</th>
+                            <th>PIC</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Rapat Kerja Tahunan BEM</td>
+                            <td>12 Ags 2026</td>
+                            <td>Aula Utama</td>
+                            <td>Budi Santoso</td>
+                            <td><span class="badge pending">Persiapan</span></td>
+                            <td><a href="#" style="color: var(--primary); text-decoration: none;">Detail</a></td>
+                        </tr>
+                        <tr>
+                            <td>Seminar Teknologi AI</td>
+                            <td>20 Ags 2026</td>
+                            <td>Auditorium</td>
+                            <td>Rina Melati</td>
+                            <td><span class="badge pending">Perencanaan</span></td>
+                            <td><a href="#" style="color: var(--primary); text-decoration: none;">Detail</a></td>
+                        </tr>
+                        <tr>
+                            <td>Latihan Dasar Kepemimpinan</td>
+                            <td>01 Sep 2026</td>
+                            <td>Villa Puncak</td>
+                            <td>Andi Pratama</td>
+                            <td><span class="badge active">Berlangsung</span></td>
+                            <td><a href="#" style="color: var(--primary); text-decoration: none;">Detail</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
